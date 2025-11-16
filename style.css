@@ -1,0 +1,121 @@
+
+
+@font-face {
+    font-family:BebasNeue-Regular;
+    src: url('./fonts/BebasNeue-Regular.ttf');
+}
+
+
+.nav button{
+     width:150px;
+     padding: 12px;
+     color:white;
+     background-color: #1572D3;
+
+}
+.navbar1{
+    margin-right: 100px;
+}
+.logo{
+    height: 30px;
+    position: relative;
+    bottom: 3px;
+}
+.registerbutton{
+    position: relative;
+    bottom: 10px;
+}
+.sectionheading{
+    color:#1572D3;
+}
+.register2{
+     width:150px;
+     padding: 12px;
+     color:white;
+     background-color:#4CAF4F;
+     border-radius: 4px;
+     border: 1px solid #4CAF4F ;
+}
+.sectionimg{
+    margin-left: 60px;
+}
+.images{
+    gap: 150px;
+
+}
+.card{
+    width:330px;
+}
+.card>img{
+    width: 15%;
+    position:relative;
+    left: 150px;  
+}
+.maincard{
+    gap: 150px;
+}
+.section5{
+    margin: 100px;
+}
+.icon1{
+    position: relative;
+    right: 40px;
+    top: 50px;
+    line-height: ;
+}
+.section5icons{
+    margin-left: 100px;
+}
+.section7{
+    margin-left: 200px;
+}
+.images6{
+    gap: 30px;
+}
+.singin{
+    color: black;
+}
+.easily{
+    position: relative;
+    top: 30px;
+    right:120px;
+    width: 100px;
+    bottom: 30px;
+}
+.divicon3{
+    width:100%;
+    
+
+}
+.fram1{
+    gap:px;
+    
+}
+.iconrightborder{
+    width: 150px;
+   ;
+}
+.searchbtn{
+     width:150px;
+     padding: 12px;
+     color:white;
+     background-color: #1572D3;
+     border-radius: 5px;
+     margin-left: 50px;
+}
+.howit{
+    text-align: center;
+}
+.workbtn{
+     width:150px;
+     padding: 12px;
+     color:#1572D3;
+     border-color: #1572D3;
+     border-radius: 8px;
+    }
+.frame17{
+    
+}
+body{
+    overflow-x: hidden;
+}
