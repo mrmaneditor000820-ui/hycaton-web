@@ -37,7 +37,7 @@
      border: 1px solid #4CAF4F ;
 }
 .sectionimg{
-    margin-left: 60px;
+    margin-left: 10px;
 }
 .images{
     gap: 150px;
@@ -118,4 +118,30 @@
 }
 body{
     overflow-x: hidden;
+}
+.cardpessinger{
+    width: 30px;
+    align-items: center;
+}
+.popularbtn{
+    padding: 10px;
+    color: #1572D3;
+    border-color: #1572D3;
+    border-radius: 5px;
+}
+.showbtn{
+    padding: 10px;
+    color: #1572D3;
+    border-color: #1572D3;
+    border-radius: 5px;
+}
+.testbtn{
+     padding: 10px;
+    color: #1572D3;
+    border-color: #1572D3;
+    border-radius: 5px;
+}
+.section7{
+    height:430px;
+    padding: 50px;
 }
