@@ -1,16 +1,17 @@
 
-
 @font-face {
     font-family:BebasNeue-Regular;
     src: url('./fonts/BebasNeue-Regular.ttf');
 }
-
+:root{
+    --primery-color:#1572D3;
+}
 
 .nav button{
      width:150px;
      padding: 12px;
      color:white;
-     background-color: #1572D3;
+     background-color:var(--primery-color);
 
 }
 .navbar1{
@@ -26,16 +27,9 @@
     bottom: 10px;
 }
 .sectionheading{
-    color:#1572D3;
+    color:var(--primery-color);
 }
-.register2{
-     width:150px;
-     padding: 12px;
-     color:white;
-     background-color:#4CAF4F;
-     border-radius: 4px;
-     border: 1px solid #4CAF4F ;
-}
+
 .sectionimg{
     margin-left: 10px;
 }
@@ -99,7 +93,7 @@
      width:150px;
      padding: 12px;
      color:white;
-     background-color: #1572D3;
+     background-color:var(--primery-color);
      border-radius: 5px;
      margin-left: 50px;
 }
@@ -109,8 +103,8 @@
 .workbtn{
      width:150px;
      padding: 12px;
-     color:#1572D3;
-     border-color: #1572D3;
+     color:var(--primery-color);
+     border-color:;
      border-radius: 8px;
     }
 .frame17{
@@ -125,20 +119,20 @@ body{
 }
 .popularbtn{
     padding: 10px;
-    color: #1572D3;
-    border-color: #1572D3;
+    color:var(--primery-color);
+    border-color:var(--primery-color);
     border-radius: 5px;
 }
 .showbtn{
     padding: 10px;
-    color: #1572D3;
-    border-color: #1572D3;
+    color:var(--primery-color);
+    border-color:var(--primery-color);
     border-radius: 5px;
 }
 .testbtn{
      padding: 10px;
-    color: #1572D3;
-    border-color: #1572D3;
+    color:var(--primery-color);
+    border-color:var(--primery-color);
     border-radius: 5px;
 }
 .section7{
