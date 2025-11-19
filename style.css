@@ -7,6 +7,10 @@
     --primery-color:#1572D3;
 }
 
+html,body{
+    overflow-x: hidden;
+}
+
 .nav button{
      width:150px;
      padding: 12px;
@@ -110,9 +114,6 @@
 .frame17{
     
 }
-body{
-    overflow-x: hidden;
-}
 .cardpessinger{
     width: 30px;
     align-items: center;
@@ -138,4 +139,10 @@ body{
 .section7{
     height:430px;
     padding: 50px;
+}
+@media (max-width:780px) {
+    .section3{
+        text-align: center;  
+    }
+
 }
